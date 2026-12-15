@@ -1,0 +1,6 @@
+{
+  "name": "Rally Point 3D",
+  "description": "A 3D perspective table-tennis game with free 2D mouse paddle control, realistic spin and smash physics, AI matches, endless solo rally mode, and procedural audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
